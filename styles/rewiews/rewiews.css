@@ -1,0 +1,121 @@
+.rewiews{
+  height: 480px;
+  width: 100%;
+  justify-content: center;
+  background-color: #E5E7EB;
+  padding-top: 10px;
+}
+.rewiews__container{
+  height: 350px;
+  width: 100%;
+  display: flex;
+}
+
+
+.rewiews__title{
+  text-align: center;
+  width: 100%;
+  padding-bottom: 8px;
+}
+
+.rewiews__title-text{
+  text-align: center;
+}
+
+.rewiews__left-button{
+  width: 60px;
+  height: 60px;
+  rotate: 180deg;
+  margin: 0;
+  border: none;
+  padding: 0;
+  width: 60px;
+  outline: none;
+  background-color: transparent;
+  display: flex;
+}
+
+.rewiews__right{
+  width: 60px;
+  height: 60px;
+  margin: 0;
+}
+
+.rewiews__left-info{
+  width: 540px;
+  height: 192px;
+  margin: auto;
+  padding-top: 32px;
+}
+
+.rewiews__right-info{
+  width: 540px;
+  height: 192px;
+  margin: auto;
+  padding-top: 32px;
+}
+
+.rewiews__rewiews{
+  height: 418px;
+  width: 100%;
+}
+
+.rewiews__rewiews-left{
+  width: 626px;
+  height: 350px;
+  background-color: #F9FAFB;
+  border-radius: 15px;
+}
+
+.rewiews__rewiews-right{
+  width: 626px;
+  height: 350px;
+  background-color: #F9FAFB;
+  border-radius: 15px;
+}
+
+.rewiews__rewiews-text{
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  position: relative;
+  gap: 24px;
+}
+
+.rewiews__left-picture{
+  padding: 0px 18px 0px 533px;
+}
+
+.rewiews__right-picture{
+  padding: 0px 18px 0px 533px;
+}
+
+.rewiews__name{
+  width: 540px;
+  height: 32px;
+  margin: 0;
+  padding-left: 43px;
+  font-family: Formular;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.rewiews__right-button{
+  border: none;
+  padding: 0;
+  width: 60px;
+  outline: none;
+  background-color: transparent;
+}
+
+.rewiews__left-button{
+  border: none;
+  padding: 0;
+  width: 60px;
+  outline: none;
+  background-color: transparent;
+}

@@ -1,0 +1,41 @@
+.benefits{
+  height: 452px;
+  width: 100%;
+  padding-top: 72px;
+  justify-content: center;
+  background-color: #E5E7EB;
+}
+
+.benefits__title{
+  width: 100%;
+  text-align: center;
+}
+
+.benefits__title-text{
+  text-align: center;
+}
+
+.benefits__form{
+  width: 496px;
+  height: 184px;
+  display: flex;
+  flex-direction: row-reverse;
+  background-color: #E5E7EB;
+}
+
+.benefits__picture{
+  height: 136px;
+  width: 136px;
+  padding: 24px 20px 24px 24px;
+}
+
+.benefits__info{
+  height: 104px;
+  width: 300px;
+  padding-top:25px;
+}
+
+.benefits_template{
+  display: grid;
+  margin: auto;
+}

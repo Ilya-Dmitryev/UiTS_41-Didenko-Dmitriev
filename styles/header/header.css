@@ -1,0 +1,176 @@
+.header{
+    background-color: #F9FAFB;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__frame1{
+    font-family: Formular;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+
+    
+}
+
+.header__frame11{
+    font-family: Formular;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+    margin-right: 30px;
+}
+
+.header__frame12{
+    font-family: Formular;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+    margin-right: 30px;
+}
+
+.header__frame13{
+    font-family: Formular;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+    margin-right: 30px;
+}
+
+.header__frame15{
+    font-family: Formular;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+
+}
+
+.header__frame16{
+    font-family: Formular;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+
+    
+}
+
+.frame17__button{
+    background-color:  #8B5CF6;
+    width: 196px;
+    height: 44px;
+    color: #F9FAFB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    border: none;
+}
+
+.frame17__button:hover{
+    background: #A78BFA;
+}
+
+.frame17__button:checked{
+    background: #6D28D9;
+}
+
+
+.header__top__logo{
+    display: flex;
+    align-items: center;
+}
+
+.header__top{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.header__top__info{
+    display: flex;
+    height: 76px;
+}
+
+.header__top__info__text{
+    text-align: right;
+    width:349px;
+    height: 72px;
+}
+
+.header__number{
+    height: 32px;
+}
+
+.header__menu{
+    display: flex;
+    justify-content: space-between;
+    height: 44px;
+}
+
+.header__menu__info{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+.header__container {
+    width: 1536px;
+}
+
+.header__button{
+    margin-right: 25px;
+    font-family: Formular;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+    border: none;
+    background-color: transparent;
+}
+
+.header__button{
+    color: #111827;
+    font-family: Formular;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+    margin-right: 24px;
+    border: none;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+.header__button:hover{
+    color:#A78BFA;
+}
+
+.header__button:checked{
+    color: #8B5CF6;
+}

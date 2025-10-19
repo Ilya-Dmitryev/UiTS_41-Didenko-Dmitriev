@@ -1,0 +1,113 @@
+.hero{
+    width: 100%;
+    padding-top: 72px;
+    padding-bottom: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-left{
+    width: 756px;
+    height: 584px;
+    padding-right: 24px; 
+}
+
+.hero-left__title{
+    width: 756px;
+    font-family: Formular;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #111827;
+
+}
+
+.hero-right__title{
+    font-family: Formular;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-bottom: 10px;
+}
+
+.hero-left__text{
+    width: 756px;
+    height: 84px;
+    font-family: Formular;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.hero-right{
+    width: 756px;
+    height: 584px;
+    padding-left: 20px;
+    background-color: #F9FAFB;
+    border-radius: 25px;
+}
+
+.hero-right__text{
+    font-family: Formular;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.hero__form{
+    width: 496px;
+    height: 408px;
+    gap: 48px;
+    display: grid;
+    grid-auto-rows: 48px;
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+    padding-top: 28px;
+    padding-right: 130px;
+    padding-bottom: 96px;
+    padding-left: 130px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.hero__name{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+.hero__button{
+    background-color: #8B5CF6;
+    color: white;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 6;
+    grid-row-end: 7;
+    margin-right: 0px;
+    border-radius: 4px;
+}
+
+.hero__button:hover{
+    background-color: #A78BFA;
+  }
+
+.hero__button_checked{
+   /* не меняет цвет background-color: #888;*/
+}

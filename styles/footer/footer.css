@@ -1,0 +1,150 @@
+.footer{
+    width: 100%;
+    height: 234px;
+    background-color: #111827;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 64px;
+}
+
+.footer__container{
+    width: 1536px;
+}
+
+.footer__top{
+    height: 98px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__frame1{
+    font-family: Formular;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+}
+
+.footer__logo{
+    width: 399px;
+    height: 98px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer__logo-top{
+    display: flex;
+    width: 379px;
+    height: 15px;
+    padding-top: 8px;
+    justify-content: flex-end;
+}
+
+.footer__logo-text{
+    font-family: Formular;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: #F9FAFB;
+}
+
+.footer__bottom-info{
+    font-family: Formular;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: #4B5563;
+}
+
+.footer__bottom-author{
+    font-family: Formular;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    text-align: right;
+    color: #4B5563;
+}
+
+.footer__info-right{
+    width: 351px;
+    height: 76px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer__info-number{
+    font-family: Formular;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+
+}
+
+.footer__info-text{
+    font-family: Formular;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+}
+
+.footer__form{
+    width: 1536px;
+    padding-top: 24px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer__bottom{
+    display: flex;
+}
+
+.footer__bottom-info{
+    width: 1146px;
+}
+
+.footer__bottom-author{
+    width: 242px;
+}
+
+.footer__button{
+    font-family: Formular;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: bottom;
+    color: #F9FAFB;
+    background-color: #111827;
+    padding-right: 24px;
+    text-decoration: none;
+}
+
+.footer__button:hover{
+    color:#A78BFA;
+}
+
+.footer__button:checked{
+    color: #8B5CF6;
+}

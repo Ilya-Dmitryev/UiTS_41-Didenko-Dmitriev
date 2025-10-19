@@ -1,0 +1,72 @@
+.garanty{
+  width: 100%;
+  height: 671px;
+  gap: 36px;
+  opacity: 1;
+  padding-bottom: 72px;
+}
+
+.garanty__title{
+  text-align: center;
+}
+
+.garanty__button{
+  margin: auto;
+  background-color: #8B5CF6;
+  width: 259px;
+  height: 44px;
+  color: #F9FAFB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  border: none;
+}
+.garanty__button:hover{
+  background: #A78BFA;
+}
+
+.garanty__text{
+  margin: auto;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  max-width: 756px;
+  height: 72px;
+}
+
+.garanty__conteiner{
+  width: 100%;
+  height: 435px;
+}
+
+.garanty__grid{
+  display:grid;
+  grid-area: a;
+  align-self: center;
+  justify-self: center;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.garanty__strani{
+  margin: 24px auto auto ;
+  display: flex;
+  align-items: center;
+  text-align:middle;
+  width: auto;
+  height: 407px;
+}
+
+.garanty__reg-china-text{
+  width: 310px;
+  text-align: center;
+}
+
+.garanty__reg-UK-text{
+  width: 310px;
+  text-align: center;
+}
